@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+  <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet">
+<meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="村上市の海・山・まちなかをバイクで巡るツーリング企画「村上ツーリング」。4つの周遊ルート、デジタルスタンプラリー、ライダー向けサポートスポットを紹介します。" />
+  <title>村上ツーリング｜村上を目的地へ</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="rock-theme">
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="村上ツーリング トップへ">
+      <span class="brand-icon" aria-hidden="true">MT</span>
+      <span class="brand-copy">
+        <strong>村上ツーリング</strong>
+        <small>MURAKAMI TOURING</small>
+      </span>
+    </a>
+
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="global-nav">
+      <span></span><span></span><span></span>
+      <span class="sr-only">メニューを開く</span>
+    </button>
+
+    <nav class="global-nav" id="global-nav" aria-label="メインメニュー">
+      <a href="#about">イベント概要</a>
+      <a href="#routes">ツーリングルート</a>
+      <a href="#stamp">スタンプラリー</a>
+      <a href="#support">ライダーサポート</a>
+      <a class="nav-cta" href="#join">参加方法</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-image" src="assets/hero_field.webp" alt="青空と緑の風景の中に停車したバイク" />
+      <div class="hero-overlay"></div>
+      <div class="hero-content reveal">
+        <p class="hero-label">RIDE THE NORTH COAST</p>
+        <p class="hero-metal-tag">MURAKAMI / NIIGATA / JAPAN</p>
+        <h1 id="hero-title">
+          <span class="hero-subtitle">村上を目的地へ</span>
+          <span class="hero-main-title">村上ツーリング</span>
+        </h1>
+        <p class="hero-lead">
+          海沿いの絶景、山あいの清水、城下町の味。<br />
+          村上の魅力を、バイクで巡るツーリング企画です。
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#routes">4つのルートを見る</a>
+          <a class="button secondary" href="#stamp">スタンプラリーを見る</a>
+        </div>
+        <p class="event-status"><span></span> 開催情報・参加方法は近日公開予定</p>
+      </div>
+      <a class="scroll-cue" href="#about" aria-label="イベント概要へ移動">
+        <span>SCROLL</span><i></i>
+      </a>
+    </section>
+
+    <section class="section intro" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow">ABOUT</p>
+        <h2>走る楽しさの先に、<br />村上との出会いを。</h2>
+        <p>
+          「村上ツーリング」は、村上駅周辺を起点に、海・山・まちなかを巡るツーリング企画です。
+          ルート上のスポットを訪れながら、景色、食、温泉を一日で楽しめます。
+        </p>
+      </div>
+
+      <div class="feature-grid reveal">
+        <article>
+          <span class="feature-number">01</span>
+          <div class="feature-symbol" aria-hidden="true">ROAD</div>
+          <h3>4つの周遊ルート</h3>
+          <p>海沿い、山側、城下町、季節限定。気分に合わせて村上を走れます。</p>
+        </article>
+        <article>
+          <span class="feature-number">02</span>
+          <div class="feature-symbol" aria-hidden="true">STAMP</div>
+          <h3>デジタルスタンプ</h3>
+          <p>アプリ不要。スマートフォンから参加し、立ち寄った記録を集めます。</p>
+        </article>
+        <article>
+          <span class="feature-number">03</span>
+          <div class="feature-symbol" aria-hidden="true">RIDER</div>
+          <h3>ライダー歓迎スポット</h3>
+          <p>バイク用品や専用駐車スペースを用意し、旅の途中をサポートします。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section routes" id="routes">
+      <div class="section-heading light reveal">
+        <p class="eyebrow">TOURING ROUTES</p>
+        <h2>今日は、どの村上を走る？</h2>
+        <p>村上駅周辺を起点に、個性の異なる4つのルートを用意しています。</p>
+      </div>
+
+      <div class="route-layout">
+        <figure class="map-card reveal">
+          <div class="interactive-map" id="interactive-map" data-active-route="coast">
+            <img
+              class="map-base"
+              src="assets/touring_map.png"
+              alt="村上市周辺のツーリングルート地図"
+            />
+            <img
+              class="map-route-overlay active"
+              data-map-route="coast"
+              src="assets/route_coast.png"
+              alt=""
+              aria-hidden="true"
+            />
+            <img
+              class="map-route-overlay"
+              data-map-route="city"
+              src="assets/route_city.png"
+              alt=""
+              aria-hidden="true"
+            />
+            <img
+              class="map-route-overlay"
+              data-map-route="mountain"
+              src="assets/route_mountain.png"
+              alt=""
+              aria-hidden="true"
+            />
+            <img
+              class="map-route-overlay"
+              data-map-route="seasonal"
+              src="assets/route_seasonal.png"
+              alt=""
+              aria-hidden="true"
+            />
+            <div class="map-active-badge" aria-live="polite">
+              <span class="map-active-color"></span>
+              <strong id="map-active-route-name">国道345号・海沿いルート</strong>
+            </div>
+          </div>
+          <figcaption>
+            選択中のルートだけを強調表示します。ルートは計画中のイメージです。
+          </figcaption>
+        </figure>
+
+        <div class="route-panel reveal">
+          <div class="route-tabs" role="tablist" aria-label="ツーリングルートを選択">
+            <button class="route-tab active route-blue" type="button" data-route="coast" role="tab" aria-selected="true">
+              <span></span>国道345号
+            </button>
+            <button class="route-tab route-red" type="button" data-route="city" role="tab" aria-selected="false">
+              <span></span>国道7号
+            </button>
+            <button class="route-tab route-green" type="button" data-route="mountain" role="tab" aria-selected="false">
+              <span></span>県道205号
+            </button>
+            <button class="route-tab route-yellow" type="button" data-route="seasonal" role="tab" aria-selected="false">
+              <span></span>朝日スーパーライン
+            </button>
+          </div>
+
+          <article class="route-detail" id="route-detail" aria-live="polite">
+            <p class="route-kicker">BLUE ROUTE</p>
+            <h3>国道345号・海沿いルート</h3>
+            <p class="route-summary">日本海を眺めながら、村上駅周辺から笹川流れを目指す海沿いのルートです。</p>
+            <div class="route-points">
+              <div><span>START</span><strong>村上駅周辺</strong></div>
+              <i aria-hidden="true">→</i>
+              <div><span>GOAL</span><strong>笹川流れ</strong></div>
+            </div>
+            <div class="route-note">
+              <strong>このルートの楽しみ</strong>
+              <p>海岸線の景色、奇岩、日本海の潮風を感じるライド。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section stamp" id="stamp">
+      <div class="stamp-layout">
+        <div class="stamp-visual reveal">
+          <div class="phone-glow"></div>
+          <img src="assets/stamp_phone.webp" alt="村上ツーリングのデジタルスタンプラリー画面イメージ" />
+        </div>
+        <div class="stamp-copy reveal">
+          <p class="eyebrow">DIGITAL STAMP RALLY</p>
+          <h2>アプリ不要。<br />巡った分だけ、村上が残る。</h2>
+          <p>
+            スマートフォンで参加できるデジタルスタンプラリーです。
+            ルート上のスポットを巡ってスタンプを集めると、地域のお店で使える特典などを楽しめます。
+          </p>
+          <ul class="check-list">
+            <li><span>✓</span>Webページからすぐに参加</li>
+            <li><span>✓</span>ルートと立ち寄りスポットを確認</li>
+            <li><span>✓</span>獲得スタンプと進み具合を表示</li>
+            <li><span>✓</span>条件達成で地域限定の特典</li>
+          </ul>
+          <p class="small-note">画面は企画段階のイメージです。内容は変更となる場合があります。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section support" id="support">
+      <div class="section-heading reveal">
+        <p class="eyebrow">RIDER SUPPORT</p>
+        <h2>停めやすい。休みやすい。<br />また走り出しやすい。</h2>
+        <p>立ち寄り先での小さな困りごとを減らし、ライダーが安心して村上を巡れる環境を目指します。</p>
+      </div>
+
+      <div class="support-grid">
+        <article class="support-card reveal">
+          <img src="assets/rider_support.webp" alt="施設内に設けたライダー向けサポート用品コーナーのイメージ" />
+          <div class="support-card-copy">
+            <p class="card-label">SUPPORT CORNER</p>
+            <h3>ライダー向け用品</h3>
+            <p>ヘルメット置き、クリーナー、汗拭きシート、季節用品、簡易救護セットなどを設置予定です。</p>
+          </div>
+        </article>
+        <article class="support-card reveal">
+          <img src="assets/rider_parking.webp" alt="屋根のあるバイク専用駐車スペースのイメージ" />
+          <div class="support-card-copy">
+            <p class="card-label">RIDER PARKING</p>
+            <h3>バイク専用駐車スペース</h3>
+            <p>施設や立ち寄りスポットに、バイクを停めやすい専用スペースを整備する計画です。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section join" id="join">
+      <div class="section-heading light reveal">
+        <p class="eyebrow">HOW TO JOIN</p>
+        <h2>スマホとバイクで、村上へ。</h2>
+        <p>参加登録から特典利用まで、すべてスマートフォンで完結する予定です。</p>
+      </div>
+
+      <ol class="join-steps reveal">
+        <li>
+          <span>STEP 1</span>
+          <strong>参加ページを開く</strong>
+          <p>専用アプリのダウンロードは不要です。</p>
+        </li>
+        <li>
+          <span>STEP 2</span>
+          <strong>走りたいルートを選ぶ</strong>
+          <p>海沿い、山側などからコースを選択します。</p>
+        </li>
+        <li>
+          <span>STEP 3</span>
+          <strong>スポットを巡る</strong>
+          <p>安全運転で各スポットを訪れ、スタンプを獲得します。</p>
+        </li>
+        <li>
+          <span>STEP 4</span>
+          <strong>特典を楽しむ</strong>
+          <p>飲食店や温泉など、村上ならではの立ち寄りを楽しみます。</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="final-cta">
+      <div class="final-cta-inner reveal">
+        <p class="eyebrow">NEXT RIDE, MURAKAMI.</p>
+        <h2>景色だけで終わらない、<br />村上ツーリングへ。</h2>
+        <p>開催時期、参加店舗、特典などの詳細は準備ができ次第公開します。</p>
+        <a class="button primary" href="#routes">ツーリングルートをもう一度見る</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#top">
+      <span class="brand-icon" aria-hidden="true">🏍</span>
+      <span class="brand-copy"><strong>村上ツーリング</strong><small>MURAKAMI TOURING</small></span>
+    </a>
+    <nav aria-label="フッターメニュー">
+      <a href="#about">イベント概要</a>
+      <a href="#routes">ルート</a>
+      <a href="#stamp">スタンプラリー</a>
+      <a href="#support">サポート</a>
+    </nav>
+    <p>© 2026 MURAKAMI TOURING PROJECT</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
